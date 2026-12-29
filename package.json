@@ -1,0 +1,15 @@
+{
+  "name": "studiorelay",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Offline runner for approved Luau tests (CLI and stdio MCP server) with honest evidence labels.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "bin": { "studiorelay": "./bin/studiorelay.mjs" },
+  "scripts": {
+    "check": "node bin/studiorelay.mjs check",
+    "demo": "node bin/studiorelay.mjs run --all",
+    "test": "node --test test/project.test.mjs test/simulate.test.mjs test/local.test.mjs test/cli-mcp.test.mjs test/offline.test.mjs"
+  }
+}

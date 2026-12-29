@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "tests": [
+    {
+      "id": "cooldown-pass",
+      "title": "Ability cooldown (working)",
+      "script": "fixtures/cooldown-pass.luau",
+      "sha256": "e7c7908458d02323de454b6411156cc3f802483eb74f2ed187b9528dfe471781",
+      "modes": [
+        "local",
+        "cloud-simulated"
+      ],
+      "timeoutSeconds": 10
+    },
+    {
+      "id": "cooldown-fail",
+      "title": "Ability cooldown (fails on purpose)",
+      "script": "fixtures/cooldown-fail.luau",
+      "sha256": "b9362fc155f34d3718f674af2c143549681102890fa8765ca1550f8d3262821f",
+      "modes": [
+        "local",
+        "cloud-simulated"
+      ],
+      "timeoutSeconds": 10
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "studiorelay": {
+      "command": "node",
+      "args": ["/absolute/path/to/studiorelay/bin/studiorelay.mjs", "mcp", "--project", "/absolute/path/to/your-tests"],
+      "env": { "STUDIORELAY_LUNE": "/absolute/path/to/lune" }
+    }
+  }
+}

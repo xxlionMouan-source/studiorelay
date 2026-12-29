@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "tests": [
+    {
+      "id": "stacking",
+      "title": "Inventory stacking",
+      "script": "fixtures/stacking.luau",
+      "sha256": "5d981c92338bc1f3e4a9d059e0973379ec4eeafe104105c76c02bd889a2549c5",
+      "modes": [
+        "local",
+        "cloud-simulated"
+      ],
+      "timeoutSeconds": 10
+    }
+  ]
+}
